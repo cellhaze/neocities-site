@@ -1,0 +1,47 @@
+body {
+  background-image: url("https://dorothyland.neocities.org/images/potentialbg.gif");
+  height: 100%;
+  font-family: Tahoma;
+}
+
+/* FONTS */
+h1,
+h2,
+h3,
+h4,
+h5,
+a {
+  font-family: "Rubik Mono One", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.center {
+  text-align: center;
+}
+
+/* Heading styling */
+
+.heading h1,
+.heading h2 {
+  background-color: rgb(51, 204, 51);
+  color: white;
+  margin: 0.5em 0;
+  width: 100%;
+}
+
+main {
+  background-color: white;
+  width: 60%;
+  margin: 0 auto;
+  text-align: center;
+  min-height: 12em;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+}
